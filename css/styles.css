@@ -376,7 +376,7 @@ body {
   background-color: white;
 }
 
-.reviews-heading {
+.review-heading {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1263,6 +1263,7 @@ body {
   .new-arrivals .section-title,
   .top-selling .section-title {
     margin-bottom: 24px;
+    font-size: 32px;
   }
   .new-arrivals .view-all-btn,
   .top-selling .view-all-btn {
@@ -1272,6 +1273,21 @@ body {
   .dress-style {
     margin-top: 0;
     padding-top: 20px;
+  }
+  .dress-style-heading {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 28px;
+  }
+  .dress-style .container h3 {
+    font-size: 24px;
+  }
+  .review-heading h2 {
+    font-size: 32px;
+  }
+  .review-heading {
+    margin-bottom: 24px;
+    margin-top: 50px;
   }
 }
 /* Mobile - Brands Section */
