@@ -1408,6 +1408,19 @@ body {
 
 }
 
+@media (max-width: 360px) {
+  .subscribe-title {
+    font-size: 24px;
+    overflow-wrap: ellipsis;
+  }
+
+  .subscribe-form {
+    font-size: 14px;
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
 /* Mobile - Brands Section */
 @media (max-width: 767px) {
   .brands-section {
@@ -1429,3 +1442,4 @@ body {
     width: auto;
   }
 }
+
